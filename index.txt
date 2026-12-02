@@ -1,0 +1,4 @@
+VardiFit - Vardiyalı çalışanlar için antrenman, öğün ve uyku planı.
+Google Play: https://play.google.com/store/apps/details?id=com.vardiyafit.app
+Gizlilik Politikası: https://docs.google.com/document/d/e/2PACX-1vTi8xMPXwoBlc8OvVMf-H7QSdSe7T8IPM4V53_GagcrLaV4dDIBx6sbvypO4iQ936U3msOZfbMzYzHA/pub
+İletişim: tanrverdahmet@gmail.com
